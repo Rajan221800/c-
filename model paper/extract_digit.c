@@ -16,7 +16,7 @@ int main()
     int num = 54321;
     int temp = num;
     int deviser = 1;
-    while (temp > 0)
+    while (temp >= 10)
     {
         temp /= 10;
         deviser *= 10;
