@@ -1,0 +1,11 @@
+# Ignore all executable files
+*.exe
+
+# Ignore object files
+*.o
+
+# Ignore temporary files
+*.tmp
+
+# Ignore VS Code settings (optional)
+.vscode/
